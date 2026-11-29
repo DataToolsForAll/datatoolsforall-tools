@@ -1,10 +1,9 @@
 title: Data Tools for All
-description: Pay-per-use data tools for AI agents and people - domain availability, Lighthouse audits, US business registry search and sitemap URLs.
+description: This site has moved to https://datatoolsforall.com/
 url: https://slizer138.github.io
 baseurl: /datatoolsforall-tools
 plugins:
-  - jekyll-seo-tag
-  - jekyll-sitemap
+  - jekyll-redirect-from
 include:
   - llms.txt
 exclude:
