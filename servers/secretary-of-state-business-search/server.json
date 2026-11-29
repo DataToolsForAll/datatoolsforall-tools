@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.slizer138/secretary-of-state-business-search",
+  "name": "com.datatoolsforall/secretary-of-state-business-search",
   "title": "US State Business Entity Search: NY, TX, CO, OR, CT (via Apify)",
   "description": "LLC/corporation search and new filings from NY, TX, CO, OR, CT state open data. $1.50 per 1,000.",
   "version": "1.0.0",
   "websiteUrl": "https://apify.com/datatoolsforall/state-business-entity-search",
   "repository": {
-    "url": "https://github.com/slizer138/datatoolsforall-tools",
+    "url": "https://github.com/DataToolsForAll/datatoolsforall-tools",
     "source": "github",
     "subfolder": "servers/secretary-of-state-business-search"
   },
   "icons": [
     {
-      "src": "https://slizer138.github.io/datatoolsforall-tools/icon.png",
+      "src": "https://datatoolsforall.com/icon.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"

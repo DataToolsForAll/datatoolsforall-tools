@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.slizer138/sitemap-url-extractor",
+  "name": "com.datatoolsforall/sitemap-url-extractor",
   "title": "Sitemap URL Extractor (via Apify)",
   "description": "Every URL from a site's sitemap.xml with lastmod, plus new/removed page diffs. $0.20 per 1,000 URLs.",
   "version": "1.0.0",
   "websiteUrl": "https://apify.com/datatoolsforall/website-sitemap-extractor",
   "repository": {
-    "url": "https://github.com/slizer138/datatoolsforall-tools",
+    "url": "https://github.com/DataToolsForAll/datatoolsforall-tools",
     "source": "github",
     "subfolder": "servers/sitemap-url-extractor"
   },
   "icons": [
     {
-      "src": "https://slizer138.github.io/datatoolsforall-tools/icon.png",
+      "src": "https://datatoolsforall.com/icon.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"

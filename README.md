@@ -13,10 +13,10 @@ This repository holds the agent-side files: a Claude Code plugin with four skill
 
 > **Disclosure.** I (Data Tools for All) built these four Actors and earn a share of what you pay for them through Apify. The skills and this page say when **not** to use them and what the free alternative is.
 
-- Website: https://slizer138.github.io/datatoolsforall-tools/
-- Tutorial: [Audit every page of a sitemap with Lighthouse for about $1](https://slizer138.github.io/datatoolsforall-tools/sitemap-lighthouse-audit)
-- Privacy: https://slizer138.github.io/datatoolsforall-tools/privacy · Terms: https://slizer138.github.io/datatoolsforall-tools/terms
-- Contact: datatoolsforall@gmail.com · Issues: https://github.com/slizer138/datatoolsforall-tools/issues
+- Website: https://datatoolsforall.com/
+- Tutorial: [Audit every page of a sitemap with Lighthouse for about $1](https://datatoolsforall.com/guides/sitemap-lighthouse-audit/)
+- Privacy: https://datatoolsforall.com/privacy/data-tools/ · Terms: https://datatoolsforall.com/terms/
+- Contact: datatoolsforall@gmail.com · Issues: https://github.com/DataToolsForAll/datatoolsforall-tools/issues
 
 ## How it works
 
@@ -36,11 +36,11 @@ https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,da
 ### Claude Code (plugin with skills)
 
 ```bash
-claude plugin marketplace add slizer138/datatoolsforall-tools
+claude plugin marketplace add DataToolsForAll/datatoolsforall-tools
 claude plugin install datatoolsforall@datatoolsforall
 ```
 
-Inside a session the same works as `/plugin marketplace add slizer138/datatoolsforall-tools` and `/plugin install datatoolsforall@datatoolsforall`, or in one step on Claude Code 2.1.275 or later: `/plugin install datatoolsforall --marketplace slizer138/datatoolsforall-tools`. Then run `/mcp`, select the plugin's `dtfa` server and sign in to Apify. The plugin adds the MCP server and four skills (`bulk-domain-availability`, `bulk-web-vitals-audit`, `us-business-entity-search`, `sitemap-url-extractor`) that teach Claude the inputs, the cost caps and the failure modes.
+Inside a session the same works as `/plugin marketplace add DataToolsForAll/datatoolsforall-tools` and `/plugin install datatoolsforall@datatoolsforall`, or in one step on Claude Code 2.1.275 or later: `/plugin install datatoolsforall --marketplace DataToolsForAll/datatoolsforall-tools`. Then run `/mcp`, select the plugin's `dtfa` server and sign in to Apify. The plugin adds the MCP server and four skills (`bulk-domain-availability`, `bulk-web-vitals-audit`, `us-business-entity-search`, `sitemap-url-extractor`) that teach Claude the inputs, the cost caps and the failure modes.
 
 MCP server only, without the skills:
 
@@ -55,7 +55,7 @@ Settings > Connectors > Add custom connector, paste the MCP URL above, then sign
 ### Codex
 
 ```bash
-codex plugin marketplace add slizer138/datatoolsforall-tools
+codex plugin marketplace add DataToolsForAll/datatoolsforall-tools
 ```
 
 or the MCP server alone:
@@ -109,14 +109,14 @@ or in `.vscode/mcp.json`:
 ### Skills only (skills CLI, any agent)
 
 ```bash
-npx skills add slizer138/datatoolsforall-tools
+npx skills add DataToolsForAll/datatoolsforall-tools
 ```
 
 The skills are plain `SKILL.md` files in [`plugins/datatoolsforall/skills/`](plugins/datatoolsforall/skills). They call the tools through the MCP server above, through the standard Apify MCP server's `call-actor` tool, or through the Apify CLI (`apify login`, then `apify call datatoolsforall/<actor> -i '<json>'`).
 
 ### Any other MCP client
 
-Use the MCP URL above with the Streamable HTTP transport and let the client run OAuth. The same four tools are listed one by one in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.slizer138/bulk-domain-availability-checker`, `io.github.slizer138/lighthouse-pagespeed-audit`, `io.github.slizer138/sitemap-url-extractor` and `io.github.slizer138/secretary-of-state-business-search` (see [`servers/`](servers)).
+Use the MCP URL above with the Streamable HTTP transport and let the client run OAuth. The same four tools are listed one by one in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `com.datatoolsforall/bulk-domain-availability-checker`, `com.datatoolsforall/lighthouse-pagespeed-audit`, `com.datatoolsforall/sitemap-url-extractor` and `com.datatoolsforall/secretary-of-state-business-search` (see [`servers/`](servers)).
 
 ### Headless and CI: use an Apify API token
 

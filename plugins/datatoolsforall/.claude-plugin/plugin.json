@@ -6,10 +6,10 @@
   "author": {
     "name": "Data Tools for All",
     "email": "datatoolsforall@gmail.com",
-    "url": "https://apify.com/datatoolsforall"
+    "url": "https://datatoolsforall.com/"
   },
-  "homepage": "https://slizer138.github.io/datatoolsforall-tools/",
-  "repository": "https://github.com/slizer138/datatoolsforall-tools",
+  "homepage": "https://datatoolsforall.com/agents/",
+  "repository": "https://github.com/DataToolsForAll/datatoolsforall-tools",
   "license": "MIT",
   "keywords": [
     "domain-availability",
@@ -24,8 +24,8 @@
     "apify"
   ],
   "icon": "./icon.png",
-  "documentationUrl": "https://github.com/slizer138/datatoolsforall-tools#readme",
-  "supportUrl": "https://github.com/slizer138/datatoolsforall-tools/issues",
-  "privacyPolicyUrl": "https://slizer138.github.io/datatoolsforall-tools/privacy",
-  "termsOfServiceUrl": "https://slizer138.github.io/datatoolsforall-tools/terms"
+  "documentationUrl": "https://github.com/DataToolsForAll/datatoolsforall-tools#readme",
+  "supportUrl": "https://datatoolsforall.com/support/#agents",
+  "privacyPolicyUrl": "https://datatoolsforall.com/privacy/data-tools/",
+  "termsOfServiceUrl": "https://datatoolsforall.com/terms/"
 }

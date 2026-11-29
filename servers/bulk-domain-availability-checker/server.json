@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.slizer138/bulk-domain-availability-checker",
+  "name": "com.datatoolsforall/bulk-domain-availability-checker",
   "title": "Bulk Domain Availability Checker (via Apify)",
   "description": "Bulk domain availability via registry RDAP: available or taken, registrar, expiry. $1 per 1,000.",
   "version": "1.0.0",
   "websiteUrl": "https://apify.com/datatoolsforall/bulk-domain-availability-checker",
   "repository": {
-    "url": "https://github.com/slizer138/datatoolsforall-tools",
+    "url": "https://github.com/DataToolsForAll/datatoolsforall-tools",
     "source": "github",
     "subfolder": "servers/bulk-domain-availability-checker"
   },
   "icons": [
     {
-      "src": "https://slizer138.github.io/datatoolsforall-tools/icon.png",
+      "src": "https://datatoolsforall.com/icon.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"

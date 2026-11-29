@@ -14,10 +14,10 @@ The plugin adds one remote MCP server (Apify's hosted server at `mcp.apify.com`,
 In Claude Code:
 
 ```text
-/plugin install datatoolsforall --marketplace slizer138/datatoolsforall-tools
+/plugin install datatoolsforall --marketplace DataToolsForAll/datatoolsforall-tools
 ```
 
-On older Claude Code versions, first run `/plugin marketplace add slizer138/datatoolsforall-tools`, then `/plugin install datatoolsforall@datatoolsforall`. Afterwards open `/mcp`, select the plugin's `dtfa` server and sign in to Apify.
+On older Claude Code versions, first run `/plugin marketplace add DataToolsForAll/datatoolsforall-tools`, then `/plugin install datatoolsforall@datatoolsforall`. Afterwards open `/mcp`, select the plugin's `dtfa` server and sign in to Apify.
 
 ## Disclosure
 
@@ -54,9 +54,9 @@ Apify also charges a start fee of a fraction of a cent per run. The skills alway
 
 ## Links
 
-- Source, install guides for other clients, and support: https://github.com/slizer138/datatoolsforall-tools
-- Privacy policy: https://slizer138.github.io/datatoolsforall-tools/privacy
-- Terms: https://slizer138.github.io/datatoolsforall-tools/terms
+- Source, install guides for other clients, and support: https://github.com/DataToolsForAll/datatoolsforall-tools
+- Privacy policy: https://datatoolsforall.com/privacy/data-tools/
+- Terms: https://datatoolsforall.com/terms/
 - Contact: datatoolsforall@gmail.com
 
 License: MIT.

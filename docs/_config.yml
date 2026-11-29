@@ -1,6 +1,6 @@
 title: Data Tools for All
 description: This site has moved to https://datatoolsforall.com/
-url: https://slizer138.github.io
+url: https://datatoolsforall.github.io
 baseurl: /datatoolsforall-tools
 plugins:
   - jekyll-redirect-from
