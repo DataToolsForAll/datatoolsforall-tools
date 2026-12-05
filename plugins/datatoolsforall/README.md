@@ -4,7 +4,7 @@ Four data tools for Claude and other AI agents, packaged as one plugin. Each too
 
 - **Bulk domain availability**: check which domain names are free, straight from the official registries (RDAP), with registrar, expiry date and age for taken names.
 - **Bulk Lighthouse audits**: run real Lighthouse on a list of URLs or every page of a sitemap, mobile and desktop, and get scores, lab Core Web Vitals (LCP, CLS, TBT and more) and the top suggested fixes.
-- **US business entity search**: look up LLCs and corporations by name or state ID, or pull new filings by date, from the official open data of New York, Texas, Colorado, Oregon and Connecticut.
+- **US Business Registry Search**: look up LLCs and corporations by name or state ID, or pull new filings by date, from the official open data of New York, Texas, Colorado, Oregon and Connecticut.
 - **Sitemap URL extraction**: list every URL in a website's sitemaps with lastmod and hreflang, and see which pages are new or removed since the last run.
 
 The plugin adds one remote MCP server (Apify's hosted server at `mcp.apify.com`, limited to these four Actors) and four skills that tell Claude when to use each tool, which inputs to set, how to keep cost under control and how to handle errors.
@@ -35,7 +35,7 @@ Every run is billed to your Apify account per result, at the prices below. Apify
 |---|---|---|---|
 | Domain availability | `datatoolsforall/bulk-domain-availability-checker` | $0.001 per domain answered (available or registered) | rows with status unknown, unsupported_tld or invalid |
 | Lighthouse audit | `datatoolsforall/bulk-lighthouse-pagespeed-audit` | $0.02 per URL per device, or $0.003 if you add your own PageSpeed Insights key | rows with an error code |
-| Business entity search | `datatoolsforall/state-business-entity-search` | $0.0015 per entity record or definitive "ID not found" answer | error rows and invalid IDs |
+| US Business Registry Search | `datatoolsforall/state-business-entity-search` | $0.0015 per entity record or definitive "ID not found" answer | error rows and invalid IDs |
 | Sitemap URLs | `datatoolsforall/website-sitemap-extractor` | $0.0002 per URL row, plus $0.0005 per URL if you turn on the HTTP status check | most error rows |
 
 Apify also charges a start fee of a fraction of a cent per run. The skills always set a result cap and ask you before any run they estimate at more than about $1.

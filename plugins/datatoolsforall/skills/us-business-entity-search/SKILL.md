@@ -1,6 +1,6 @@
 ---
 name: us-business-entity-search
-description: Search registered LLCs, corporations, nonprofits and partnerships by name or by state ID, or pull every new filing since a date, from official state open data for New York, Texas, Colorado, Oregon and Connecticut, normalized to one schema (status, entity type, formation date, addresses, registered agent where published, source link). Use for KYB and vendor checks, due diligence, confirming a company exists and is active in one of these five states, or building a feed of newly formed businesses. Texas data is the Texas Comptroller's franchise-tax permit holder list, and the New York and Oregon datasets list active entities only. Runs the pay-per-use Apify Actor datatoolsforall/state-business-entity-search on the user's own Apify account (USD 0.0015 per record).
+description: Search registered LLCs, corporations, nonprofits and partnerships by name or by state ID, or pull every new filing since a date, from official state open data for New York, Texas, Colorado, Oregon and Connecticut, normalized to one schema (status, entity type, formation date, addresses, registered agent where published, source link). Use for KYB and vendor checks, due diligence, confirming a company exists and is active in one of these five states, or building a feed of newly formed businesses. Texas data is the Texas Comptroller's franchise-tax permit holder list, and the New York and Oregon datasets list active entities only. Runs US Business Registry Search, the pay-per-use Apify Actor datatoolsforall/state-business-entity-search, on the user's own Apify account (USD 0.0015 per record).
 license: MIT
 compatibility: Needs this plugin's MCP server (mcp.apify.com with Apify OAuth sign-in), or the standard Apify MCP server with call-actor, or the Apify CLI after apify login. Needs an Apify account.
 metadata:
@@ -9,7 +9,7 @@ metadata:
   disclosure: The author built this Actor and earns from paid runs.
 ---
 
-# US business entity search (NY, TX, CO, OR, CT)
+# US Business Registry Search (NY, TX, CO, OR, CT)
 
 Queries each state's official open-data portal (Socrata SODA API) and returns one normalized row per entity, with a `sourceUrl` that reproduces the record at the source.
 

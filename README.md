@@ -116,7 +116,7 @@ The skills are plain `SKILL.md` files in [`plugins/datatoolsforall/skills/`](plu
 
 ### Any other MCP client
 
-Use the MCP URL above with the Streamable HTTP transport and let the client run OAuth. The same four tools are listed one by one in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `com.datatoolsforall/bulk-domain-availability-checker`, `com.datatoolsforall/lighthouse-pagespeed-audit`, `com.datatoolsforall/sitemap-url-extractor` and `com.datatoolsforall/secretary-of-state-business-search` (see [`servers/`](servers)).
+Use the MCP URL above with the Streamable HTTP transport and let the client run OAuth. The same four tools are listed one by one in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `com.datatoolsforall/bulk-domain-availability-checker`, `com.datatoolsforall/lighthouse-pagespeed-audit`, `com.datatoolsforall/sitemap-url-extractor` and `com.datatoolsforall/us-business-registry-search` (see [`servers/`](servers)).
 
 ### Headless and CI: use an Apify API token
 
@@ -223,7 +223,7 @@ curl -X POST "https://api.apify.com/v2/acts/datatoolsforall~website-sitemap-extr
 
 ### Search US business entities in NY, TX, CO, OR and CT
 
-`datatoolsforall/state-business-entity-search` searches LLCs, corporations, nonprofits and partnerships by name or state ID, or pulls new filings since a date, from official state open data, normalized to one schema with a link to each source record.
+US Business Registry Search (`datatoolsforall/state-business-entity-search`) searches LLCs, corporations, nonprofits and partnerships by name or state ID, or pulls new filings since a date, from official state open data, normalized to one schema with a link to each source record.
 
 - **Input:** `{"states": ["CO"], "searchNames": ["acme"], "maxResultsPerState": 20}` or `{"states": ["CO"], "formedAfter": "7 days", "maxResultsPerState": 500}`
 - **Output fields:** `state`, `entityId`, `entityName`, `entityType`, `status`, `isActive`, `formationDate`, `principalAddress`, `mailingAddress`, `registeredAgent`, `matchedBy`, `sourceDataset`, `sourceUrl`, `errorCode`, and more.

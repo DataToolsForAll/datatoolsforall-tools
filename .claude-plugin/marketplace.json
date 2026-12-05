@@ -1,6 +1,6 @@
 {
   "name": "datatoolsforall",
-  "description": "Pay-per-use data tools for AI agents: bulk domain availability (RDAP), bulk Lighthouse audits with lab Core Web Vitals, sitemap URL extraction, and US business entity search in NY, TX, CO, OR and CT state open data. Runs on your own Apify account.",
+  "description": "Pay-per-use data tools for AI agents: bulk domain availability (RDAP), bulk Lighthouse audits with lab Core Web Vitals, sitemap URL extraction, and US Business Registry Search in NY, TX, CO, OR and CT state open data. Runs on your own Apify account.",
   "owner": {
     "name": "Data Tools for All",
     "email": "datatoolsforall@gmail.com",
