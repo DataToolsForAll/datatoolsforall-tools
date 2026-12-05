@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Check many domain names for availability (registry RDAP), run Lighthouse audits on URL lists or whole sitemaps (lab metrics), list every URL in a site's sitemaps, and search LLCs and corporations in New York, Texas, Colorado, Oregon and Connecticut state open data. Pay-per-use Apify Actors billed to your own Apify account.",
   "author": {
-    "name": "Data Tools for All",
+    "name": "Data Tools For All",
     "email": "datatoolsforall@gmail.com",
     "url": "https://datatoolsforall.com/"
   },

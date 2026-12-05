@@ -1,4 +1,4 @@
-# Data Tools for All
+# Data Tools For All
 
 > Pay-per-use data tools for AI agents and people, run as Apify Actors on the caller's own Apify account: bulk domain availability (registry RDAP), bulk Lighthouse audits with lab Core Web Vitals metrics, sitemap URL extraction, and US Business Registry Search in New York, Texas, Colorado, Oregon and Connecticut state open data. The author builds these Actors and earns from paid runs.
 

@@ -4,7 +4,7 @@ description: Run real Lighthouse 13 audits on a list of URLs or on the pages of 
 license: MIT
 compatibility: Needs this plugin's MCP server (mcp.apify.com with Apify OAuth sign-in), or the standard Apify MCP server with call-actor, or the Apify CLI after apify login. Needs an Apify account.
 metadata:
-  author: Data Tools for All
+  author: Data Tools For All
   actor: datatoolsforall/bulk-lighthouse-pagespeed-audit
   disclosure: The author built this Actor and earns from paid runs.
 ---

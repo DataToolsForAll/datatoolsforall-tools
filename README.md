@@ -1,4 +1,4 @@
-# Data Tools for All: data tools for AI agents and people
+# Data Tools For All: data tools for AI agents and people
 
 Four pay-per-use data tools that Claude, Codex, Cursor, VS Code or any MCP client can call, and that you can also run by hand or from Python:
 
@@ -11,7 +11,7 @@ Four pay-per-use data tools that Claude, Codex, Cursor, VS Code or any MCP clien
 
 This repository holds the agent-side files: a Claude Code plugin with four skills, an Agent Plugins manifest for Codex and Cursor, MCP Registry entries, an llms.txt, and copy-paste setup for each client. The tools themselves run on Apify.
 
-> **Disclosure.** I (Data Tools for All) built these four Actors and earn a share of what you pay for them through Apify. The skills and this page say when **not** to use them and what the free alternative is.
+> **Disclosure.** I (Data Tools For All) built these four Actors and earn a share of what you pay for them through Apify. The skills and this page say when **not** to use them and what the free alternative is.
 
 - Website: https://datatoolsforall.com/
 - Tutorial: [Audit every page of a sitemap with Lighthouse for about $1](https://datatoolsforall.com/guides/sitemap-lighthouse-audit/)

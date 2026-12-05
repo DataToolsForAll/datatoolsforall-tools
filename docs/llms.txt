@@ -1,5 +1,5 @@
-# Data Tools for All
+# Data Tools For All
 
 > This site has moved. The current llms.txt is at https://datatoolsforall.com/llms.txt
 
-- [Data Tools for All](https://datatoolsforall.com/llms.txt)
+- [Data Tools For All](https://datatoolsforall.com/llms.txt)

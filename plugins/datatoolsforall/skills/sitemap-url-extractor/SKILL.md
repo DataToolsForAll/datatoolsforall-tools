@@ -4,7 +4,7 @@ description: List every page URL a website publishes in its sitemaps (found via 
 license: MIT
 compatibility: Needs this plugin's MCP server (mcp.apify.com with Apify OAuth sign-in), or the standard Apify MCP server with call-actor, or the Apify CLI after apify login. Needs an Apify account.
 metadata:
-  author: Data Tools for All
+  author: Data Tools For All
   actor: datatoolsforall/website-sitemap-extractor
   disclosure: The author built this Actor and earns from paid runs.
 ---

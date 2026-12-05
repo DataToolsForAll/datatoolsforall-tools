@@ -1,4 +1,4 @@
-# Data Tools for All
+# Data Tools For All
 
 Four data tools for Claude and other AI agents, packaged as one plugin. Each tool is a pay-per-use Actor on the Apify platform that runs on **your own Apify account**:
 
@@ -21,7 +21,7 @@ On older Claude Code versions, first run `/plugin marketplace add DataToolsForAl
 
 ## Disclosure
 
-The author, Data Tools for All, built these four Actors and earns a share of what you pay for them through Apify. The skills tell Claude when **not** to use them and what the free alternative is.
+The author, Data Tools For All, built these four Actors and earns a share of what you pay for them through Apify. The skills tell Claude when **not** to use them and what the free alternative is.
 
 ## How sign-in and billing work
 

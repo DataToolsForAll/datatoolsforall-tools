@@ -1,7 +1,7 @@
 {
   "name": "datatoolsforall",
   "interface": {
-    "displayName": "Data Tools for All"
+    "displayName": "Data Tools For All"
   },
   "plugins": [
     {
