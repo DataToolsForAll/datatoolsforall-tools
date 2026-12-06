@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "datatoolsforall",
-  "version": "1.0.0",
-  "description": "Check many domain names for availability (registry RDAP), run Lighthouse audits on URL lists or whole sitemaps (lab metrics), list every URL in a site's sitemaps, and search LLCs and corporations in New York, Texas, Colorado, Oregon and Connecticut state open data. Pay-per-use Apify Actors billed to your own Apify account.",
+  "version": "1.1.0",
+  "description": "Check many domain names for availability (registry RDAP), run Lighthouse audits on URL lists or whole sitemaps (lab metrics), list every URL in a site's sitemaps, search LLCs and corporations in New York, Texas, Colorado, Oregon and Connecticut state open data, and find the frameworks and SDKs inside Android and iOS app files (APK, AAB, IPA). Pay-per-use Apify Actors billed to your own Apify account.",
   "author": {
     "name": "Data Tools For All",
     "email": "datatoolsforall@gmail.com",
@@ -17,6 +17,8 @@
     "core-web-vitals",
     "sitemap",
     "business-entity-search",
+    "mobile-app-analysis",
+    "sdk-detection",
     "apify"
   ]
 }

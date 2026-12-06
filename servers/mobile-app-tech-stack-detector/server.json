@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.datatoolsforall/mobile-app-tech-stack-detector",
+  "title": "Mobile App Tech Stack Detector: APK, AAB & IPA SDK Scanner (via Apify)",
+  "description": "Frameworks and SDKs inside APK, AAB, XAPK and IPA files, with evidence. $0.01 per file analysed.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/datatoolsforall/mobile-app-tech-stack-detector",
+  "repository": {
+    "url": "https://github.com/DataToolsForAll/datatoolsforall-tools",
+    "source": "github",
+    "subfolder": "servers/mobile-app-tech-stack-detector"
+  },
+  "icons": [
+    {
+      "src": "https://datatoolsforall.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=datatoolsforall/mobile-app-tech-stack-detector",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional 'Bearer <your Apify token>' if your client cannot do OAuth. Runs bill per event to your Apify account.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

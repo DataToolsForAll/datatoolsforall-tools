@@ -1,6 +1,6 @@
 {
   "name": "datatoolsforall",
-  "description": "Pay-per-use data tools for AI agents: bulk domain availability (RDAP), bulk Lighthouse audits with lab Core Web Vitals, sitemap URL extraction, and US Business Registry Search in NY, TX, CO, OR and CT state open data. Runs on your own Apify account.",
+  "description": "Pay-per-use data tools for AI agents: bulk domain availability (RDAP), bulk Lighthouse audits with lab Core Web Vitals, sitemap URL extraction, US Business Registry Search in NY, TX, CO, OR and CT state open data, and the frameworks and SDKs inside APK, AAB and IPA files. Runs on your own Apify account.",
   "owner": {
     "name": "Data Tools For All",
     "email": "datatoolsforall@gmail.com",
@@ -10,7 +10,7 @@
     {
       "name": "datatoolsforall",
       "source": "./plugins/datatoolsforall",
-      "description": "Check many domain names for availability, run Lighthouse audits on URL lists or whole sitemaps, list every URL in a site's sitemaps, and search LLCs and corporations in NY, TX, CO, OR and CT state open data. Pay-per-use Apify Actors billed to your own Apify account.",
+      "description": "Check many domain names for availability, run Lighthouse audits on URL lists or whole sitemaps, list every URL in a site's sitemaps, search LLCs and corporations in NY, TX, CO, OR and CT state open data, and find the frameworks and SDKs inside APK, AAB and IPA app files. Pay-per-use Apify Actors billed to your own Apify account.",
       "category": "data",
       "tags": [
         "domain-availability",
@@ -22,6 +22,8 @@
         "seo",
         "business-registry",
         "kyb",
+        "mobile-app-analysis",
+        "sdk-detection",
         "apify"
       ]
     }

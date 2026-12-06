@@ -1,17 +1,18 @@
 # Data Tools For All: data tools for AI agents and people
 
-Four pay-per-use data tools that Claude, Codex, Cursor, VS Code or any MCP client can call, and that you can also run by hand or from Python:
+Five pay-per-use data tools that Claude, Codex, Cursor, VS Code or any MCP client can call, and that you can also run by hand or from Python:
 
 | Task | Apify Actor | Price |
 |---|---|---|
 | [Check if hundreds of domain names are available](#check-if-many-domain-names-are-available) | [`datatoolsforall/bulk-domain-availability-checker`](https://apify.com/datatoolsforall/bulk-domain-availability-checker) | $0.001 per domain answered |
 | [Run Lighthouse on every page of a sitemap](#run-lighthouse-on-many-pages-or-a-whole-sitemap) | [`datatoolsforall/bulk-lighthouse-pagespeed-audit`](https://apify.com/datatoolsforall/bulk-lighthouse-pagespeed-audit) | $0.02 per URL per device |
+| [Find the frameworks and SDKs inside APK, AAB and IPA files](#find-the-frameworks-and-sdks-inside-app-files) | [`datatoolsforall/mobile-app-tech-stack-detector`](https://apify.com/datatoolsforall/mobile-app-tech-stack-detector) | $0.01 per file analysed |
 | [Search LLCs and corporations in NY, TX, CO, OR and CT](#search-us-business-entities-in-ny-tx-co-or-and-ct) | [`datatoolsforall/state-business-entity-search`](https://apify.com/datatoolsforall/state-business-entity-search) | $0.0015 per record |
 | [Get every URL from a website's sitemap](#get-every-url-from-a-websites-sitemap) | [`datatoolsforall/website-sitemap-extractor`](https://apify.com/datatoolsforall/website-sitemap-extractor) | $0.0002 per URL |
 
-This repository holds the agent-side files: a Claude Code plugin with four skills, an Agent Plugins manifest for Codex and Cursor, MCP Registry entries, an llms.txt, and copy-paste setup for each client. The tools themselves run on Apify.
+This repository holds the agent-side files: a Claude Code plugin with five skills, an Agent Plugins manifest for Codex and Cursor, MCP Registry entries, an llms.txt, and copy-paste setup for each client. The tools themselves run on Apify.
 
-> **Disclosure.** I (Data Tools For All) built these four Actors and earn a share of what you pay for them through Apify. The skills and this page say when **not** to use them and what the free alternative is.
+> **Disclosure.** I (Data Tools For All) built these five Actors and earn a share of what you pay for them through Apify. The skills and this page say when **not** to use them and what the free alternative is.
 
 - Website: https://datatoolsforall.com/
 - Tutorial: [Audit every page of a sitemap with Lighthouse for about $1](https://datatoolsforall.com/guides/sitemap-lighthouse-audit/)
@@ -20,10 +21,10 @@ This repository holds the agent-side files: a Claude Code plugin with four skill
 
 ## How it works
 
-All four tools are reachable through **Apify's hosted MCP server**. This URL loads exactly these four tools and nothing else:
+All five tools are reachable through **Apify's hosted MCP server**. This URL loads exactly these five tools and nothing else:
 
 ```text
-https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor
+https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/mobile-app-tech-stack-detector,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor
 ```
 
 - **Sign-in:** the first call opens Apify's sign-in page in your browser (OAuth). No token to copy. You need a free Apify account.
@@ -40,12 +41,12 @@ claude plugin marketplace add DataToolsForAll/datatoolsforall-tools
 claude plugin install datatoolsforall@datatoolsforall
 ```
 
-Inside a session the same works as `/plugin marketplace add DataToolsForAll/datatoolsforall-tools` and `/plugin install datatoolsforall@datatoolsforall`, or in one step on Claude Code 2.1.275 or later: `/plugin install datatoolsforall --marketplace DataToolsForAll/datatoolsforall-tools`. Then run `/mcp`, select the plugin's `dtfa` server and sign in to Apify. The plugin adds the MCP server and four skills (`bulk-domain-availability`, `bulk-web-vitals-audit`, `us-business-entity-search`, `sitemap-url-extractor`) that teach Claude the inputs, the cost caps and the failure modes.
+Inside a session the same works as `/plugin marketplace add DataToolsForAll/datatoolsforall-tools` and `/plugin install datatoolsforall@datatoolsforall`, or in one step on Claude Code 2.1.275 or later: `/plugin install datatoolsforall --marketplace DataToolsForAll/datatoolsforall-tools`. Then run `/mcp`, select the plugin's `dtfa` server and sign in to Apify. The plugin adds the MCP server and five skills (`bulk-domain-availability`, `bulk-web-vitals-audit`, `mobile-app-tech-stack-detector`, `us-business-entity-search`, `sitemap-url-extractor`) that teach Claude the inputs, the cost caps and the failure modes.
 
 MCP server only, without the skills:
 
 ```bash
-claude mcp add --transport http dtfa "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
+claude mcp add --transport http dtfa "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/mobile-app-tech-stack-detector,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
 ```
 
 ### Claude.ai and Claude Desktop
@@ -61,7 +62,7 @@ codex plugin marketplace add DataToolsForAll/datatoolsforall-tools
 or the MCP server alone:
 
 ```bash
-codex mcp add dtfa --url "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
+codex mcp add dtfa --url "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/mobile-app-tech-stack-detector,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
 codex mcp login dtfa
 ```
 
@@ -75,7 +76,7 @@ Add this to `~/.cursor/mcp.json` (or `.cursor/mcp.json` in a project):
 {
   "mcpServers": {
     "dtfa": {
-      "url": "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
+      "url": "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/mobile-app-tech-stack-detector,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
     }
   }
 }
@@ -84,13 +85,13 @@ Add this to `~/.cursor/mcp.json` (or `.cursor/mcp.json` in a project):
 Or paste this install link into your browser's address bar:
 
 ```text
-cursor://anysphere.cursor-deeplink/mcp/install?name=dtfa&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWRhdGF0b29sc2ZvcmFsbC9idWxrLWRvbWFpbi1hdmFpbGFiaWxpdHktY2hlY2tlcixkYXRhdG9vbHNmb3JhbGwvYnVsay1saWdodGhvdXNlLXBhZ2VzcGVlZC1hdWRpdCxkYXRhdG9vbHNmb3JhbGwvc3RhdGUtYnVzaW5lc3MtZW50aXR5LXNlYXJjaCxkYXRhdG9vbHNmb3JhbGwvd2Vic2l0ZS1zaXRlbWFwLWV4dHJhY3RvciJ9
+cursor://anysphere.cursor-deeplink/mcp/install?name=dtfa&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWRhdGF0b29sc2ZvcmFsbC9idWxrLWRvbWFpbi1hdmFpbGFiaWxpdHktY2hlY2tlcixkYXRhdG9vbHNmb3JhbGwvYnVsay1saWdodGhvdXNlLXBhZ2VzcGVlZC1hdWRpdCxkYXRhdG9vbHNmb3JhbGwvbW9iaWxlLWFwcC10ZWNoLXN0YWNrLWRldGVjdG9yLGRhdGF0b29sc2ZvcmFsbC9zdGF0ZS1idXNpbmVzcy1lbnRpdHktc2VhcmNoLGRhdGF0b29sc2ZvcmFsbC93ZWJzaXRlLXNpdGVtYXAtZXh0cmFjdG9yIn0=
 ```
 
 ### VS Code (GitHub Copilot agent mode)
 
 ```bash
-code --add-mcp '{"name":"dtfa","type":"http","url":"https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"}'
+code --add-mcp '{"name":"dtfa","type":"http","url":"https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/mobile-app-tech-stack-detector,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"}'
 ```
 
 or in `.vscode/mcp.json`:
@@ -100,7 +101,7 @@ or in `.vscode/mcp.json`:
   "servers": {
     "dtfa": {
       "type": "http",
-      "url": "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
+      "url": "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/mobile-app-tech-stack-detector,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
     }
   }
 }
@@ -116,7 +117,7 @@ The skills are plain `SKILL.md` files in [`plugins/datatoolsforall/skills/`](plu
 
 ### Any other MCP client
 
-Use the MCP URL above with the Streamable HTTP transport and let the client run OAuth. The same four tools are listed one by one in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `com.datatoolsforall/bulk-domain-availability-checker`, `com.datatoolsforall/lighthouse-pagespeed-audit`, `com.datatoolsforall/sitemap-url-extractor` and `com.datatoolsforall/us-business-registry-search` (see [`servers/`](servers)).
+Use the MCP URL above with the Streamable HTTP transport and let the client run OAuth. The same five tools are listed one by one in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `com.datatoolsforall/bulk-domain-availability-checker`, `com.datatoolsforall/lighthouse-pagespeed-audit`, `com.datatoolsforall/mobile-app-tech-stack-detector`, `com.datatoolsforall/sitemap-url-extractor` and `com.datatoolsforall/us-business-registry-search` (see [`servers/`](servers)).
 
 ### Headless and CI: use an Apify API token
 
@@ -125,7 +126,7 @@ Only if your client cannot do OAuth (CI jobs, servers, scripts). Create a token 
 Claude Code:
 
 ```bash
-claude mcp add --transport http dtfa "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor" --header "Authorization: Bearer $APIFY_TOKEN"
+claude mcp add --transport http dtfa "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/mobile-app-tech-stack-detector,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor" --header "Authorization: Bearer $APIFY_TOKEN"
 ```
 
 Cursor (`mcp.json`):
@@ -134,7 +135,7 @@ Cursor (`mcp.json`):
 {
   "mcpServers": {
     "dtfa": {
-      "url": "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor",
+      "url": "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/mobile-app-tech-stack-detector,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor",
       "headers": { "Authorization": "Bearer ${env:APIFY_TOKEN}" }
     }
   }
@@ -145,7 +146,7 @@ Codex (`~/.codex/config.toml`):
 
 ```toml
 [mcp_servers.dtfa]
-url = "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
+url = "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/mobile-app-tech-stack-detector,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
 bearer_token_env_var = "APIFY_TOKEN"
 ```
 
@@ -159,7 +160,7 @@ VS Code (`.vscode/mcp.json`, prompts for the token once and stores it securely):
   "servers": {
     "dtfa": {
       "type": "http",
-      "url": "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor",
+      "url": "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/mobile-app-tech-stack-detector,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor",
       "headers": { "Authorization": "Bearer ${input:apify-token}" }
     }
   }
@@ -221,6 +222,16 @@ curl -X POST "https://api.apify.com/v2/acts/datatoolsforall~website-sitemap-extr
 - **Limits:** these are **lab** metrics under simulated conditions, not real-user field data; INP needs field data (the optional own-key mode adds Chrome UX Report data when Google has it). Audit only sites you own or may test. About 10 to 60 seconds per audit.
 - **Free alternative for one page:** Lighthouse in Chrome DevTools or pagespeed.web.dev.
 
+### Find the frameworks and SDKs inside app files
+
+Mobile App Tech Stack Detector (`datatoolsforall/mobile-app-tech-stack-detector`) reads Android (`.apk`, `.aab`, `.xapk` / `.apks`) and iOS (`.ipa`) files from direct download links and returns the framework or game engine, the third-party SDKs with the evidence for each, and the app's id, version, OS levels, permissions and privacy settings. It downloads only the parts of each file it needs.
+
+- **Input:** `{"fileUrls": ["https://example.com/app.apk"]}`, optional `deepScan` (class names, on by default), `maxDownloadMbPerFile`
+- **Output fields:** `platform`, `packaging`, `appId`, `appName`, `versionName`, `minOs`, `targetOs`, `framework`, `frameworkVariant`, `frameworkEvidence`, `sdks` (name, vendor, category, evidence), `sdkCount`, `classScan`, `permissions`, `privacyManifest`, `usageDescriptions`, `bytesFetched`, `errorCode`, and more.
+- **Price:** $0.01 per file analysed. Error rows are free. The cost is at most the number of URLs times $0.01.
+- **Limits:** needs a direct link to the file; it does not search or download from Google Play or the App Store. "Not found" means no signature matched, not "not used": obfuscation and App Store encryption hide some SDKs. Analyse only files you own or may analyse.
+- **Free alternative for one file:** Android Studio's APK Analyzer, or open the file as a ZIP.
+
 ### Search US business entities in NY, TX, CO, OR and CT
 
 US Business Registry Search (`datatoolsforall/state-business-entity-search`) searches LLCs, corporations, nonprofits and partnerships by name or state ID, or pulls new filings since a date, from official state open data, normalized to one schema with a link to each source record.
@@ -243,7 +254,7 @@ US Business Registry Search (`datatoolsforall/state-business-entity-search`) sea
 
 ## Cost guards the skills follow
 
-- Always set the cap input: `maxDomains`, `maxUrls`, `maxUrlsPerSite` or `maxResultsPerState`.
+- Always set the cap input: `maxDomains`, `maxUrls`, `maxUrlsPerSite` or `maxResultsPerState`. For the app scanner, the number of URLs in `fileUrls` is the cap.
 - Estimate the cost before running, and ask the user before any run estimated at more than about $1.
 - With the standard Apify MCP server, pass `callOptions.maxTotalChargeUsd` to `call-actor`; with the API, the `maxTotalChargeUsd` query parameter.
 - One run per request, no repeated runs to double-check, and long runs are followed with `get-actor-run` instead of being started again.

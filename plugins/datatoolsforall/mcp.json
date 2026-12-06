@@ -3,7 +3,7 @@
   "mcpServers": {
     "dtfa": {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
+      "url": "https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker,datatoolsforall/bulk-lighthouse-pagespeed-audit,datatoolsforall/mobile-app-tech-stack-detector,datatoolsforall/state-business-entity-search,datatoolsforall/website-sitemap-extractor"
     }
   }
 }

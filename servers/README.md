@@ -6,6 +6,7 @@ One `server.json` per tool, in the [official MCP Registry](https://registry.mode
 |---|---|---|
 | `bulk-domain-availability-checker` | `com.datatoolsforall/bulk-domain-availability-checker` | `https://mcp.apify.com/?tools=datatoolsforall/bulk-domain-availability-checker` |
 | `lighthouse-pagespeed-audit` | `com.datatoolsforall/lighthouse-pagespeed-audit` | `https://mcp.apify.com/?tools=datatoolsforall/bulk-lighthouse-pagespeed-audit` |
+| `mobile-app-tech-stack-detector` | `com.datatoolsforall/mobile-app-tech-stack-detector` | `https://mcp.apify.com/?tools=datatoolsforall/mobile-app-tech-stack-detector` |
 | `sitemap-url-extractor` | `com.datatoolsforall/sitemap-url-extractor` | `https://mcp.apify.com/?tools=datatoolsforall/website-sitemap-extractor` |
 | `us-business-registry-search` | `com.datatoolsforall/us-business-registry-search` | `https://mcp.apify.com/?tools=datatoolsforall/state-business-entity-search` |
 
@@ -17,7 +18,7 @@ The names start with `com.datatoolsforall/`, so the registry checks ownership of
 
 ```bash
 mcp-publisher login dns --domain datatoolsforall.com --private-key "$MCP_PRIVATE_KEY"
-for d in bulk-domain-availability-checker lighthouse-pagespeed-audit sitemap-url-extractor us-business-registry-search; do
+for d in bulk-domain-availability-checker lighthouse-pagespeed-audit mobile-app-tech-stack-detector sitemap-url-extractor us-business-registry-search; do
   (cd "servers/$d" && mcp-publisher validate && mcp-publisher publish)
 done
 curl -s "https://registry.modelcontextprotocol.io/v0.1/servers?search=com.datatoolsforall"
